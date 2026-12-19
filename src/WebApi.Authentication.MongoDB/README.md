@@ -39,8 +39,3 @@ services.AddSegregatedApiSecretProvider<CustomerApiSecret, CustomerId>(configura
             return collection;
         });
 ```
-
-# Documentation
-
-Auto generated documentation via [DocFx](https://github.com/dotnet/docfx) is available
-here: https://steffenskov.github.io/WebApi.Authentication/

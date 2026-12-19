@@ -165,11 +165,6 @@ builder.Services.AddApiSecretProvider<RoleBasedApiSecret>(configuration)
     .AddApiSecretMongoRepository(db, "api-secrets");
 ```
 
-# Documentation
-
-Auto generated documentation via [DocFx](https://github.com/dotnet/docfx) is available
-here: https://steffenskov.github.io/WebApi.Authentication/
-
 # Compatibility
 
 ## MongoDB
